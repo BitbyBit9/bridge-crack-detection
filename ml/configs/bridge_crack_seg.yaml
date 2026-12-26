@@ -1,0 +1,10 @@
+# Ultralytics YOLO11-seg Dataset Configuration for Bridge Crack Segmentation
+# Group B14 - PES Modern College of Engineering
+
+path: ./ml/dataset/final_seg
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: crack

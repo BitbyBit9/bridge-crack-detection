@@ -1,0 +1,12 @@
+# Ultralytics YOLO11 Dataset Configuration for Bridge Crack Detection
+# Group B14 - PES Modern College of Engineering
+
+path: ./ml/dataset/final
+train: train/images
+val: val/images
+test: test/images
+
+# Classes
+names:
+  0: crack
+
